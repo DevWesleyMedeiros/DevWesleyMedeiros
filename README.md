@@ -27,9 +27,9 @@
 
 ## 👨‍🚀 Sobre mim
 
-Sou **desenvolvedor Fullstack** com foco em **aplicações web** (principalmente **React + TypeScript**) e construção/consumo de **APIs**. Gosto de trabalhar com UI consistente, código limpo e entregas orientadas a produto, sempre buscando equilibrar usabilidade, performance e manutenção.
+Sou **desenvolvedor Fullstack** com foco em **aplicações web** (principalmente **React + Next.js, TypeScript, Node.js e Postgresql**) e construção/consumo de **APIs**. Gosto de trabalhar com UI consistente, código limpo e entregas orientadas a produto, sempre buscando equilibrar usabilidade, performance e manutenção.
 
-Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que facilita comunicação em times globais, leitura de documentação e colaboração em projetos.
+Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que facilita a comunicação em times globais, a leitura de documentação e colaboração em projetos.
 
 ---
 
@@ -46,24 +46,8 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
 ![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-
-<h4>Backend</h4>
-
-![API REST](https://img.shields.io/badge/API_REST-FF6F00?style=for-the-badge&logo=swagger&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-<h4>Ferramentas</h4>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### 📚 Work on
-
-<h4>Frontend</h4>
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 
@@ -71,8 +55,14 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![API REST](https://img.shields.io/badge/API_REST-FF6F00?style=for-the-badge&logo=swagger&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+<h4>Ferramentas</h4>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 <h4>Ferramentas</h4>
 
