@@ -64,6 +64,8 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
+![Docker](https://shields.io)
+![CI/CD](https://shields.io)
 
 ---
 
