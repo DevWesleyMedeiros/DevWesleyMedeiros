@@ -81,15 +81,17 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
   </a>
 </div>
 
-<h3>meu portfólio (my-portfolio)</h3>
+### 💻 [Meu Portfólio](https://my-portfolio-react-refector.vercel.app/) (`my-portfolio`)
+- **Hub profissional e vitrine de engenharia** desenvolvido com React, TypeScript e Tailwind CSS, apresentando estudos de caso, arquitetura de projetos e canais diretos de contato.
+- **Demo ao vivo:** https://my-portfolio-react-refector.vercel.app/
 
-- Página de divulgação dos meus projetos pessoais e presença online.
-- Demo: https://my-portfolio-react-refector.vercel.app/
+### 🍔 [Casa do Hambúrguer](https://casa-do-hamburger.vercel.app/) (`casa-do-hamburger`)
+- **Plataforma fullstack de e-commerce e pedidos** construída com React, TypeScript, Node.js e PostgreSQL, com foco em arquitetura limpa, gerenciamento de estado e integração escalável com banco de dados.
+- **Demo ao vivo:** https://casa-do-hamburger.vercel.app/ | **Repositório:** https://github.com/DevWesleyMedeiros/casa-do-hamburger
 
-<h3>casa-do-hamburger</h3>
-
-- Projeto em TypeScript focado em prática e evolução de arquitetura/organização de código.
-- Repositório: https://casa-do-hamburger.vercel.app/
+### 📊 [Apuração Brasil 2026](https://github.com/DevWesleyMedeiros/apuracao-brasil-2026) (`apuracao-brasil-2026`)
+- **Dashboard interativo de acompanhamento eleitoral** desenvolvido em TypeScript e React, com foco em visualização de dados, consumo otimizado de APIs e performance de renderização.
+- **Repositório:** https://apuracao-brasil-2026-nu.vercel.app/
 
 ---
 
