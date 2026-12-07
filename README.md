@@ -55,7 +55,6 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![API REST](https://img.shields.io/badge/API_REST-FF6F00?style=for-the-badge&logo=swagger&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -63,13 +62,8 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<h4>Ferramentas</h4>
-
 ![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -81,6 +75,9 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
   </a>
   <a href="https://github.com/DevWesleyMedeiros/casa-do-hamburger">
     <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=DevWesleyMedeiros&repo=casa-do-hamburger&theme=radical&hide_border=true&bg_color=0d1117" alt="casa-do-hamburger" />
+  </a>
+  <a href="https://github.com/DevWesleyMedeiros/apuracao-brasil-2026">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=DevWesleyMedeiros&upuracoes-brasil-2026&theme=radical&hide_border=true&bg_color=0d1117" alt="apurações brasil 2026" />
   </a>
 </div>
 
@@ -99,13 +96,10 @@ Tenho fluência **C1 em inglês** e nível **B1 em espanhol** (CEFR), o que faci
 ## 📬 Contato
 
 <p align="center">
-  <a href="mailto:devwesleymedeiros@outlook.com">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Outlook" />
-  </a>
   <a href="https://www.linkedin.com/in/weslei-medeiros/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://my-portfolio-kohl-tau-60.vercel.app/">
+  <a href="https://my-portfolio-react-refector.vercel.app/">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-7D25CF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
   </a>
 </p>
